@@ -503,6 +503,10 @@
   "name": "Kez",
   "npc": "npc_dota_hero_kez"
  },
+ "150": {
+  "name": "Bex & Bogg",
+  "npc": "npc_dota_hero_bex"
+ },
  "155": {
   "name": "Largo",
   "npc": "npc_dota_hero_largo"
